@@ -1,0 +1,13 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+sqlalchemy==2.0.35
+pydantic==2.9.2
+python-dotenv==1.0.1
+langgraph==0.2.28
+langchain-core==0.3.9
+langchain-groq==0.2.0
+
+# Uncomment whichever DB driver you need for the assignment's required
+# MySQL/PostgreSQL stack (SQLite, used by default, needs no driver):
+# psycopg2-binary==2.9.9      # PostgreSQL
+# pymysql==1.1.1              # MySQL
